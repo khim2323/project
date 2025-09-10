@@ -1,0 +1,84 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f8f8f8;
+}
+
+header {
+    background: #e67e22;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+.food-menu {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 2rem 0;
+    flex-wrap: wrap;
+}
+
+.food-item {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 1rem;
+    width: 220px;
+    text-align: center;
+    transition: box-shadow 0.2s;
+}
+
+.food-item:hover {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+.food-item img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.food-item h2 {
+    font-size: 1.2rem;
+    margin: 0.5rem 0 0.25rem 0;
+}
+
+.food-item p {
+    color: #555;
+    font-size: 0.95rem;
+    margin: 0.25rem 0 0.5rem 0;
+}
+
+.price {
+    color: #e67e22;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+button {
+    background: #e67e22;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1.2rem;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 0.5rem;
+}
+
+button:hover {
+    background: #ca6f1e;
+}
+
+footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}

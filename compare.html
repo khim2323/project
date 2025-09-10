@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เปรียบเทียบความคุ้มค่าสินค้า</title>
+    <link rel="stylesheet" href="compare.css">
+</head>
+<body>
+    <header>
+        <h1>เปรียบเทียบความคุ้มค่าสินค้า</h1>
+    </header>
+    <main>
+        <section class="compare-section">
+            <form id="compareForm">
+                <div class="input-group">
+                    <label>ชื่อสินค้า 1:</label>
+                    <input type="text" id="name1" required>
+                </div>
+                <div class="input-group">
+                    <label>ราคา (บาท):</label>
+                    <input type="number" id="price1" required>
+                </div>
+                <div class="input-group">
+                    <label>ปริมาณ (กรัม/มล./ชิ้น):</label>
+                    <input type="number" id="qty1" required>
+                </div>
+                <hr>
+                <div class="input-group">
+                    <label>ชื่อสินค้า 2:</label>
+                    <input type="text" id="name2" required>
+                </div>
+                <div class="input-group">
+                    <label>ราคา (บาท):</label>
+                    <input type="number" id="price2" required>
+                </div>
+                <div class="input-group">
+                    <label>ปริมาณ (กรัม/มล./ชิ้น):</label>
+                    <input type="number" id="qty2" required>
+                </div>
+                <button type="submit">เปรียบเทียบ</button>
+            </form>
+            <div id="result"></div>
+        </section>
+    </main>
+    <footer>
+        <p>© 2025 เปรียบเทียบความคุ้มค่าสินค้า</p>
+    </footer>
+    <script src="compare.js"></script>
+</body>
+</html>

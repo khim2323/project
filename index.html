@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แสดงสินค้า</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>ร้านค้าออนไลน์</h1>
+    </header>
+    <main>
+        <section class="products">
+            <div class="product">
+                <img src="" alt="เสื้อยืดสีขาว">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQIAAADDCAMAAABeUu/HAAAAhFBMVEX///8AAAD8/Py4uLiampr29vaysrLz8/OgoKBVVVUEBAT5+fnh4eHt7e1nZ2fw8PDn5+dERETW1tYvLy90dHSCgoK+vr7Ly8shISE5OTlcXFyqqqoXFxeLi4vFxcXQ0NBMTExra2tJSUk2NjYPDw8oKCh5eXmRkZE/Pz8bGxuEhIRhYWHBNrpiAAAL3ElEQVR4nO2ci3qiOhCAI4qCgCAiqHiB1lv1/d/vJOE2E4KXrhbak/87Z3dDA81MkslkMkCIQqFQKBQKhUKhUCgUCoVCoVAoFAqFQqFQKBQKhUKhUCgU7aDx/2BZY5e0pvrFTUSrX2I34wu3HvDbuNNmiU6+/7A2iAYQO7vonsC1obbFVWDxtCVcLHvwGC4h3iWIWxVZwPnoQUI6DahAc3htQGDpy3aWsBzxmWOPew/x6RK/lxzPx64MBtqOHWrhOuLXLSSkt4WllESweNaZBkYmvLZEJcSAkHRuXo2D3bLogBS1cOHzi314zSQTWNySFSwarL5WPIWPhf22UQXs+avBx8H+6pAKcBNnXAUamgehfYBFoheiFjJpxEAP6eORVUJvSujTh71jfDX1VqWGDHErlx676I1Bs5dODKU4MXnHZYUrfgi7HuJhgghZ9TiZpk6bQmNS3MQpbxrSy4VMYXGnoWnRp9X9dQ8YwxMfJhJonYXL7c/Ia1lqiP+Fm5nw8TmFzd7ZsMLV8mFxQet7M1qt1AG1d0ZPtjyMuXq65xYYQjtNdtHfg2bPyAVWMMgJFjdUpiu8ENDlpHkebNuWV8JCaCOf2gMks3uGRZ3sQYmtoUfYzwEdFTs4BmbppOQ6b1tcCWhQM1J60Z3CgeyF8Ocr7BQk1LZBDXyM6P1omAzbFfA+x57AkV5EjlBgpbC4rW5haoqrymyRSBy2V4L1P+0Ozn6Ih8Y440IbjGQe6qW8PbZgUNsHGNnlTGL23mPyYg2WGtDwVrIroDHOofbcg/ZhoSGDucHr5dyZltoZ9w5ZjwewRtS2iPeo+7EGnNy8F8s6bOGzkY8wjoLqh3T15J1sw2Ey7l63Y5yaBqinM0JrnB/BBWBGPPjDjwvwlDPHT9DgqV0B74MWv4wtQY5QMkLmPYa30JG/r4ZAafrhMNnvWpXvPiPJfs4nG1g0NGgYDnb9lsIvHOQPRRpcdWcvJCcSxaF4BE7lvV2Zd+b3wFuwD7wpHoo12KZ4j4B2xDk6WiSESEHIrL00OhQUz8QxqFGb4j2AJpPFuhkpEIILGVQnk9LwVxqkrtKKaJZlsf8tq5NTou4UUJ8fybxwkXmf42BSRVLJh5yCw8e04Dzv4vI4kQgzRUJurAQWdySV3DLufVThj5FcR71u7hX8g6ShZgIn+9aGM39lSW/JpMtPX+LqBmwzll0KkhSIkQLOATZ8iQ2mIb8FdXBjpCBobkh7LJtaW3Ky0C7KQesloDoW2X3Ja7BJ1D1qkYI6TmEw+dAwG2/JVaBJ3c2MZReNocwpwEx0FE0IqdcjPzEqHSCtYZhUvmOX8O7Pg74LS1PHqQUXsHya1N3k5Ac03ULmFGAO2CnY4FCIRAWCUwBZtSlqE8WOuPkwNCDI1/WbrX2xI7Yb50H/e+GitxoQNMb3e1mzfX8NSgd4PiLordgioYCSGRsV+sMhM61M+tDKP94DMt0TWe9NdSFSgJyCPdRCHhrXTKgbYfY/KgusN3rnKNDQtr8Pu7vA0D9BaW3jA5MUDpw8VQAFlEwXyfV8DoptTJJ3njtuYScmKMqRs7Aj2KdHdj5SlffIRQiyZguHTnLJ7sHq6X4Y0F65bt83DzR82NGXrWUJSWFxiKfOEWktsNhTLWQ9n9wSAFmjzYptRdKd9UKRs1+iEavIatDhIPj0hPP1TC8olL4WIgX4pHXCGyvEWr6D5xvZDD0P3Pu1n0cjcWGi0Ap/lO5+RkgvgXCMNsKHzTrrRTQP+s+3z42P06xrPvvOm9aCMC0ei1b4CIf7Mja6YN6R1zPAQVKeMIKW2fNz88Cyt5tig7UI3rejsg/FyTZ2YaROXYjN+8hG/rRDbLgi8KARPmV6pmG+kVaLz+aNrrRzLueneNhRd/umeBcVYwGvBKuAHyejZfbRjhz5IVxrzWLb/fpZwJ54zOYn/SeOhlGt48RD3hc4mmBjAemDbBgYOFMV+NB67tEv16pWoHxfPdysoEdyDd8bcB7wlBgOWtOZNa87h46QU4Cm/pROdBtK/OkK7uYASqqhv/OS5w+w4mcbG1Z+NRo/NbkUv0KIhhFS2yKYOg6lUz8CuUnMsMDmuwTFl9bylMJyONjxsarOH7yO35yFqBHvqzcujCHOnmVDQ9RAr++gEKIzQj3GWouyDBYuTmH9iIcQeL6u29ujGINdr8L3x5SsCRMkH2bCGJeoYOYg67dhY6jQyZjuGZlO0QbCbY4U9KCvHA3Segw62P1EUI0t/Gn+7zJVlsOGRi1LMMCJhhFOx+FWG6WnjF2vMVJQ5LO6dnwFtq/Q6MfmLW4ggmk4KltOhJwCatk0vMNj7EDS3bg3Ixb8YRYDc5CS3IZTJi4r1b3T30iTkpOhU7Txvdh80Bb+GvKGebxHDAx/amgXZRDBV+YqQAurJzuYKtgYZ2lIZhFEZSe9G96+bEmkv050Cupn7IMRipPaBEUKslwSF3tCNzTQwH7g/5D4WuELFme/EUwsXfJLwihe+FEPxMYCDXk9vewxI+hRrtOb0o7BnzlJPCqa9wPkTkwR3xOiYQzkL9dyCoZECCRnKoAjQx57bFRGb7L92ZP2DygtcQ+gOxaZPyLslYfOAr5uoGtw/dv72btYOCfrruhgCMyOP/0uRiFfvoEX0yIZaGD0ehbq9SO2lte8//RUIugDylgaP37CXAbC84w4cbvDwEdrRzTNxUgBG0xsr4Ozcuno+Pq6r4H9Knx5MOw+pciZCrSwD7Aye+TDa31Ph3Vom7egONQzDWhkV1WhRNuTub8zDMbziLSQj1yN6bCpyr+3SXPC4ONwxyQuT86Lft1zAL/1G8G8h3DCQfMLeSWrYSu5Zzgh+lVvh4KXk7WRbaxm903A+g3x8EcbC522y4seWg5kfzjPV8vbSlgMWjxY1+HanbywIzQ3mieHSv4bOljyjZDW1psI+ITkVZtSJzJubYoQ6bZ6HaMVcOpTP+uJ59sEQp6WEwdn2RmsjENgt2QCSGGtBL93JQQw7z9E+JcXDpoybTB8XiTG+2Mh9xBfO2Kv0+XCWM6D25RSDZY/WH3KxG3AZPFw8QsZPwkfBSexWZNCqP7iPHtijbT8YSDPOm1gvSliIS1n2tWbFmb94s+uk+DzwfOe0XZuim9z3mZh2JX07RkDkh9t4NUq3xvH6ckcHB94aYja/tzxe/ADFZRr/ymD805wbC8XI+GbnP75YhqrezPBi9Ppk5EQOtd2HXrrQB7S5Vnz2vHLGMsSAcues8PNjaB4Tf5cA+eTRzpgAEqm8vZO2VzQw82NA0z/dJ2hrn1sBHzmbmBnNCBLoMqae2u5dnfDFAv2oAbWQXFo9twXjt6JJG+kIGnYNuv9efKc7S+5+Pj0uAt4DfMgYzHY4XmgedHgflZ2A2bcIRNY0ZgRzqBjd23O4yiL4jj+8DR5zPGtP4e5ge37wVKa3zUYw6+OfJ/sEVlaRHcGP6Tx9Zh8f/8CJfR6eyNztbqzDALsWyad/+SflbCfZBkbnZSf1L7W9AYCv5uSl9Q+UPJakpPeVQtQ8nBg61sK6LudV4D4AcNXwczH4phvsrtqA3LsZ+I7T2Hk8fBOi88QP1v2GsZmv9UAyFPsXrLsC/BQwJ0v43aHm+7xE4xL9+J8+aHMsFfxslFQfNFqmKVFaL9nFPjf3PPWNcC+2ZXmoYDuRAIewP72xrfG/pR9CvX3CJ+hP3Dgf5t8BhSpcb+QWznRj6sg/eHUuJfygm3S7NKhzxR/g4YP0D7ONOZrwK9ZACTMnzkAEllco8wN/M0a+JdlcXHq4gcnvkGeW/D0UPiIOxoNfZYi5f5ZDRzDd3824efQiPe0b3DY2H9HAVyM+rdtb2L2O/SZ9lfhpQ/LPwv8zAv6IyOgopZqI2fyV0xgDdqjPp8MN43ibONbee2/B9/cxjfDiMtL8X7An9QAgwrmDBuUsJ/NI6eq95d1QEh0EhfIdXKJq1jwn5UeMrJ3xtFczmazpRmc+r73V+2fQqG4z//C6ikUCoVCoVAoFAqFQqFQKBQKhUKhUCgUCoVCoVAoFAqFQqFQKBQKhULgP/jvm8np3k12AAAAAElFTkSuQmCC" alt="เสื้อยืดสีขาว">
+                <h2>เสื้อยืดสีขาว</h2>
+                <p>เสื้อยืดผ้าฝ้าย 100% ใส่สบาย</p>
+                <span class="price">฿250</span>
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=400&q=80" alt="กางเกงยีนส์">
+                <h2>กางเกงยีนส์</h2>
+                <p>กางเกงยีนส์แฟชั่น ทรงสวย</p>
+                <span class="price">฿550</span>
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80" alt="เสื้อเชิ้ตแขนยาว">
+                <h2>เสื้อเชิ้ตแขนยาว</h2>
+                <p>เสื้อเชิ้ตแขนยาวสำหรับทำงาน</p>
+                <span class="price">฿400</span>
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1469398715555-76331a6c7fa0?auto=format&fit=crop&w=400&q=80" alt="เสื้อกันหนาว">
+                <h2>เสื้อกันหนาว</h2>
+                <p>เสื้อกันหนาวผ้านุ่ม ใส่สบาย</p>
+                <span class="price">฿650</span>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>© 2025 ร้านค้าออนไลน์</p>
+    </footer>
+</body>
+</html>
